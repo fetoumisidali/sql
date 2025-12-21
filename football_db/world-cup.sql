@@ -5,6 +5,14 @@ CREATE TABLE world(
     continent VARCHAR(100) NOT NULL
 );
 
+-- CREATE TABLE world(
+--     id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY ,
+--     year INT UNIQUE,
+--     country VARCHAR(100) NOT NULL,
+--     continent VARCHAR(100) NOT NULL
+-- )
+
+
 INSERT INTO world (year, country, continent) VALUES
 (1930, 'Uruguay', 'South America'),
 (1934, 'Italy', 'Europe'),
